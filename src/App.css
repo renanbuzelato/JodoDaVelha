@@ -1,4 +1,92 @@
+/* Estilo Global */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Layout Principal */
+.game {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  align-items: flex-start;
+}
+
+/* Painel de Informações e Status */
+.status {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Grade do Tabuleiro */
+.board-row {
+  display: flex;
+}
+
+/* Quadrado Individual */
 .square {
-  font-size: medium;
-  color: blue;
+  background: #fff;
+  border: 2px solid #bdc3c7;
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 80px;
+  height: 84px;
+  width: 84px;
+  margin-right: -2px;
+  margin-bottom: -2px;
+  padding: 0;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.0s ease;
+  color: #2c3e50;
+}
+
+.square:hover {
+  background: #ecf0f1;
+}
+
+.square:focus {
+  outline: none;
+}
+
+/* Lista de Movimentos (Histórico) */
+.game-info {
+  font-size: 16px;
+}
+
+.game-info ol {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.game-info li {
+  margin-bottom: 8px;
+}
+
+.game-info button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.game-info button:hover {
+  background-color: #2980b9;
 }
